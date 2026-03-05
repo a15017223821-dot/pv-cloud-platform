@@ -1,0 +1,1467 @@
+<!-- Project Workbench Dashboard -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>个人中心</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#10b981",
+                        "background": "#FFFFFF",
+                        "surface": "#F9FAFB",
+                        "text-main": "#111827",
+                        "text-secondary": "#4B5563",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #FFFFFF;
+            color: #111827;
+            overflow: hidden;}
+        .ios-list-item:active {
+            background-color: #f3f4f6;
+        }::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background border-x border-slate-100 overflow-hidden">
+<header class="flex items-center bg-white px-4 py-3 shrink-0 z-20 border-b border-slate-50">
+<button class="flex items-center justify-center p-1 -ml-1 text-text-main" onclick="history.back()">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</button>
+<h2 class="flex-1 text-center text-text-main text-lg font-bold leading-tight mr-8">个人中心</h2>
+</header>
+<div class="flex-1 flex flex-col px-4 py-4 space-y-4 overflow-hidden">
+<div class="bg-slate-50 rounded-3xl p-6 flex flex-col items-center shrink-0">
+<div class="size-20 rounded-full bg-white shadow-sm flex items-center justify-center overflow-hidden mb-3">
+<span class="material-symbols-outlined text-4xl text-slate-300">person</span>
+</div>
+<h3 class="text-lg font-bold text-text-main">张益铭</h3>
+<p class="text-xs text-text-secondary mt-1">天际新能源投资集团</p>
+</div>
+<div class="flex flex-col shrink-0">
+<div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 mb-2">基本信息</div>
+<div class="bg-slate-50 rounded-2xl overflow-hidden">
+<div class="flex items-center justify-between px-4 py-3.5 border-b border-white">
+<span class="text-sm text-text-secondary">账号</span>
+<span class="text-sm font-medium text-text-main">138 **** 8888</span>
+</div>
+<div class="flex items-center justify-between px-4 py-3.5 border-b border-white">
+<span class="text-sm text-text-secondary">姓名</span>
+<span class="text-sm font-medium text-text-main">张益铭</span>
+</div>
+<div class="flex items-center justify-between px-4 py-3.5 border-b border-white">
+<span class="text-sm text-text-secondary">岗位</span>
+<span class="text-sm font-medium text-text-main">项目经理</span>
+</div>
+<div class="flex items-center justify-between px-4 py-3.5">
+<span class="text-sm text-text-secondary">所属单位</span>
+<span class="text-sm font-medium text-text-main text-right">天际新能源投资集团</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col shrink-0">
+<div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 mb-2">设置</div>
+<div class="bg-slate-50 rounded-2xl overflow-hidden">
+<div class="ios-list-item flex items-center justify-between px-4 py-3.5 border-b border-white transition-colors">
+<span class="text-sm text-text-secondary">通知设置</span>
+<span class="material-symbols-outlined text-slate-300 text-lg">chevron_right</span>
+</div>
+<div class="ios-list-item flex items-center justify-between px-4 py-3.5 transition-colors">
+<span class="text-sm text-text-secondary">版本更新</span>
+<div class="flex items-center gap-2">
+<span class="text-xs text-slate-400">v2.4.0</span>
+<span class="material-symbols-outlined text-slate-300 text-lg">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-grow"></div>
+<div class="pb-6 pt-2 shrink-0">
+<button class="w-full h-14 rounded-2xl border-2 border-red-50 text-red-500 font-bold text-base flex items-center justify-center gap-2 active:bg-red-50 transition-colors">
+<span class="material-symbols-outlined text-xl">logout</span>
+                    退出登录
+                </button>
+</div>
+</div>
+</div>
+
+</body></html>
+
+<!-- Project Workbench Dashboard -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>项目工作台 - 项目状态概览</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#10b981",
+                        "background": "#FFFFFF",
+                        "surface": "#F9FAFB",
+                        "text-main": "#111827",
+                        "text-secondary": "#4B5563",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #FFFFFF;
+            color: #111827;
+            overflow: hidden;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background overflow-hidden border-x border-slate-100 shadow-xl">
+<header class="flex items-center bg-white px-4 py-3 justify-between z-20 shrink-0">
+<button class="size-8 rounded-full bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-slate-500 text-xl">account_circle</span>
+</button>
+<h2 class="text-text-main text-lg font-bold leading-tight">项目工作台</h2>
+<button class="size-8 rounded-full bg-primary text-white flex items-center justify-center active:scale-95 transition-transform shadow-sm">
+<span class="material-symbols-outlined text-xl font-bold">add</span>
+</button>
+</header>
+<div class="px-4 bg-white shrink-0">
+<div class="flex border-b border-slate-100 gap-8 mb-4">
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-primary pb-2 pt-1" href="#">
+<p class="text-sm font-bold">进行中</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-text-secondary pb-2 pt-1" href="#">
+<p class="text-sm font-medium">已归档</p>
+</a>
+</div>
+<div class="grid grid-cols-3 gap-3 mb-5">
+<div class="bg-slate-50 rounded-xl p-3 flex flex-col items-center border border-slate-100">
+<div class="size-8 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-lg">apartment</span>
+</div>
+<span class="text-[10px] text-text-secondary font-medium">水泥屋顶</span>
+<span class="text-sm font-bold text-text-main">12</span>
+</div>
+<div class="bg-slate-50 rounded-xl p-3 flex flex-col items-center border border-slate-100">
+<div class="size-8 rounded-lg bg-purple-100 text-purple-600 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-lg">grid_view</span>
+</div>
+<span class="text-[10px] text-text-secondary font-medium">BIPV</span>
+<span class="text-sm font-bold text-text-main">5</span>
+</div>
+<div class="bg-slate-50 rounded-xl p-3 flex flex-col items-center border border-slate-100">
+<div class="size-8 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-lg">factory</span>
+</div>
+<span class="text-[10px] text-text-secondary font-medium">彩钢瓦</span>
+<span class="text-sm font-bold text-text-main">8</span>
+</div>
+</div>
+</div>
+<div class="flex-1 px-4 space-y-4 overflow-hidden flex flex-col pb-4">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1 shrink-0">核心项目</h4>
+<div class="relative group flex-1 min-h-0 rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+<img alt="solar" class="absolute inset-0 w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxDq2seci73JRKU__7aH81DOEk4tDDCtK9xr2kXgE5pDvSLfemG2A62b5OY1mYwKlj_FsjWo_E7vnLi2O9p05HIBcqTGQ1HcPiVm5tmNaBl-vhnLY0nPSjrS-nWz-EPxE7WpGdv6ZSouJXp3M8E-EMV8Xgyg_5wDUEaY3SrYXSI21u57pqXt0T2W-yFb98yiPLA7JPVUaY8DkXZe7EYuE5N3CAaGxA7ayJuicqLEwYiZYcL-wqYYQu_L8ICx0-qj91j4WG-D8wr3w"/>
+<div class="relative z-10 p-4 flex flex-col h-full bg-white/70 backdrop-blur-[1px]">
+<div class="flex justify-between items-start mb-auto">
+<div>
+<h3 class="text-text-main font-bold text-base">天际工业园</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-slate-400">location_on</span>
+<span class="text-[10px] text-slate-500">江苏 · 南京</span>
+</div>
+</div>
+<span class="bg-blue-50/90 text-blue-600 border border-blue-100 px-2 py-0.5 rounded text-[10px] font-bold">水泥屋顶</span>
+</div>
+<div class="mt-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="flex-1 bg-slate-200/50 rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full w-[7.1%] rounded-full shadow-[0_0_8px_rgba(16,185,129,0.4)]"></div>
+</div>
+<span class="text-[10px] font-bold text-primary">7.1%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-text-secondary">商务洽谈 (1/14)</span>
+<div class="size-6 rounded-full bg-white/80 border border-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-slate-400">person</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group flex-1 min-h-0 rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+<img alt="bipv" class="absolute inset-0 w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANYe2cMeM4Zfam9Es6q7xgmFHNJjQ3OVZdJ8pb-hDg599biuhh6PRCGZcdM5nn3Ll6De73MTXzKPOygdnBH9XmHeow3ohpvI9EQf3OjOR41IhLTtXhCI63OOM98IQz4maTY4BGkIVWwsQSy7s4mhAD5KCKbchb2sVwiabFCV-i-dRhmLmjMqRZ4hs1KlS0K2VLy15kWYffy_vQTifdGre0tkOgZ_x8UrdhF_n_H8wdLqK9a4t5STSWAwuooW3b1nLoH6RnePtWg1s"/>
+<div class="relative z-10 p-4 flex flex-col h-full bg-white/70 backdrop-blur-[1px]">
+<div class="flex justify-between items-start mb-auto">
+<div>
+<h3 class="text-text-main font-bold text-base">绿道科技园</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-slate-400">location_on</span>
+<span class="text-[10px] text-slate-500">浙江 · 杭州</span>
+</div>
+</div>
+<span class="bg-purple-50/90 text-purple-600 border border-purple-100 px-2 py-0.5 rounded text-[10px] font-bold">BIPV</span>
+</div>
+<div class="mt-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="flex-1 bg-slate-200/50 rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full w-[14.2%] rounded-full shadow-[0_0_8px_rgba(16,185,129,0.4)]"></div>
+</div>
+<span class="text-[10px] font-bold text-primary">14.2%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-text-secondary">现场勘测 (2/14)</span>
+<div class="size-6 rounded-full bg-white/80 border border-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-slate-400">person</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group flex-1 min-h-0 rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+<img alt="warehouse" class="absolute inset-0 w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx1OSu_hEB8anfTLcWBqoy0F5WqkH3CdQq-8NaijBFdApL_VLYvQYcdg4lb9EmT8I2kHZEmnnUmLqAxygwfKwuS6QjBIc-pobQDju5zWT2n8GBT_8ZD4V3xkhaBqTZtp7ANgzP0EISp_RNjNQDbkVDacRAyWjg7ACS_7kDnxd6Vd4C8qUGxa15J65BADRQ73otKMPG9zNFPwCGi9GKw392bN0RIfjU-voXbvVALD-kCT14sIz5jL6f45i_bCSws5au-zS68Agc8-Y"/>
+<div class="relative z-10 p-4 flex flex-col h-full bg-white/70 backdrop-blur-[1px]">
+<div class="flex justify-between items-start mb-auto">
+<div>
+<h3 class="text-text-main font-bold text-base">西岸物流中心</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-slate-400">location_on</span>
+<span class="text-[10px] text-slate-500">广东 · 深圳</span>
+</div>
+</div>
+<span class="bg-blue-50/90 text-blue-600 border border-blue-100 px-2 py-0.5 rounded text-[10px] font-bold">水泥屋顶</span>
+</div>
+<div class="mt-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="flex-1 bg-slate-200/50 rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full w-[21.4%] rounded-full shadow-[0_0_8px_rgba(16,185,129,0.4)]"></div>
+</div>
+<span class="text-[10px] font-bold text-primary">21.4%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-text-secondary">投资测算 (3/14)</span>
+<div class="size-6 rounded-full bg-white/80 border border-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-slate-400">person</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<nav class="shrink-0 border-t border-slate-100 bg-white/95 backdrop-blur-md px-4 pb-6 pt-2 z-30">
+<div class="flex justify-between">
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-primary" href="#">
+<span class="material-symbols-outlined filled" style="font-variation-settings: 'FILL' 1;">folder</span>
+<p class="text-[10px] font-bold">项目</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">calculate</span>
+<p class="text-[10px] font-medium">测算</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<p class="text-[10px] font-medium">知识库</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">article</span>
+<p class="text-[10px] font-medium">资讯</p>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>
+
+<!-- Project Workbench Dashboard -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#10b981",
+                        "background": "#FFFFFF",
+                        "surface": "#F8FAFC",
+                        "text-main": "#1F2937",
+                        "text-secondary": "#64748B",
+                        "text-muted": "#94A3B8"
+                    },
+                    fontFamily: {
+                        "sans": ["Noto Sans SC", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            min-height: 100dvh;
+            background-color: #FFFFFF;
+            color: #1F2937;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+        .price-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-sans antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<div class="sticky top-0 z-30 ios-blur px-4 pt-4 pb-0">
+<div class="flex items-center justify-center mb-4">
+<h1 class="text-[17px] font-bold tracking-tight text-text-main">知识库</h1>
+</div>
+<div class="flex items-center border-b border-slate-100">
+<button class="flex-1 py-3 text-[14px] font-medium text-text-secondary">采购价格</button>
+<button class="flex-1 py-3 text-[14px] font-medium text-text-secondary">地方政策文件</button>
+<button class="flex-1 py-3 text-[14px] font-bold border-b-2 border-primary text-primary">电价数据</button>
+</div>
+</div>
+<div class="px-4 pt-4">
+<div class="flex gap-2">
+<div class="flex-1 relative">
+<select class="block w-full pl-3 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm appearance-none focus:ring-primary focus:border-primary">
+<option>广东省</option>
+<option>江苏省</option>
+<option>浙江省</option>
+</select>
+<div class="absolute inset-y-0 right-0 pr-2.5 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-text-muted text-lg">expand_more</span>
+</div>
+</div>
+<div class="flex-1 relative">
+<select class="block w-full pl-3 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm appearance-none focus:ring-primary focus:border-primary">
+<option>广州市</option>
+<option>深圳市</option>
+<option>东莞市</option>
+</select>
+<div class="absolute inset-y-0 right-0 pr-2.5 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-text-muted text-lg">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4 mt-6 space-y-6">
+<div class="price-grid">
+<div class="bg-emerald-50/50 p-4 rounded-2xl border border-emerald-100">
+<p class="text-[11px] text-emerald-700 font-medium mb-1">大工业平均电价</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-emerald-600">0.654</span>
+<span class="text-[10px] text-emerald-500 font-medium">元/kWh</span>
+</div>
+</div>
+<div class="bg-blue-50/50 p-4 rounded-2xl border border-blue-100">
+<p class="text-[11px] text-blue-700 font-medium mb-1">市场交易均价</p>
+<div class="flex items-baseline gap-1">
+<span class="text-xl font-bold text-blue-600">0.482</span>
+<span class="text-[10px] text-blue-500 font-medium">元/kWh</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+<div class="p-4 border-b border-slate-50 flex justify-between items-center">
+<h3 class="text-sm font-bold text-text-main">分时电价详情</h3>
+<span class="text-[10px] text-text-muted">2024年5月执行</span>
+</div>
+<div class="p-0">
+<table class="w-full text-sm">
+<thead>
+<tr class="bg-slate-50/50 text-text-secondary text-[11px]">
+<th class="py-2 px-4 font-medium text-left">时段</th>
+<th class="py-2 px-4 font-medium text-left">时间范围</th>
+<th class="py-2 px-4 font-medium text-right">单价 (元)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-50">
+<tr>
+<td class="py-3 px-4 flex items-center gap-1.5">
+<div class="w-1.5 h-1.5 rounded-full bg-rose-500"></div>
+<span class="text-text-main font-medium">尖峰</span>
+</td>
+<td class="py-3 px-4 text-text-secondary text-xs">10:00-12:00</td>
+<td class="py-3 px-4 text-right font-bold text-rose-600">1.243</td>
+</tr>
+<tr>
+<td class="py-3 px-4 flex items-center gap-1.5">
+<div class="w-1.5 h-1.5 rounded-full bg-orange-400"></div>
+<span class="text-text-main font-medium">高峰</span>
+</td>
+<td class="py-3 px-4 text-text-secondary text-xs">08:00-10:00</td>
+<td class="py-3 px-4 text-right font-bold text-orange-500">0.982</td>
+</tr>
+<tr>
+<td class="py-3 px-4 flex items-center gap-1.5">
+<div class="w-1.5 h-1.5 rounded-full bg-slate-300"></div>
+<span class="text-text-main font-medium">平时</span>
+</td>
+<td class="py-3 px-4 text-text-secondary text-xs">12:00-14:00</td>
+<td class="py-3 px-4 text-right font-bold text-text-main">0.654</td>
+</tr>
+<tr>
+<td class="py-3 px-4 flex items-center gap-1.5">
+<div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div>
+<span class="text-text-main font-medium">低谷</span>
+</td>
+<td class="py-3 px-4 text-text-secondary text-xs">00:00-08:00</td>
+<td class="py-3 px-4 text-right font-bold text-emerald-500">0.321</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-sm font-bold text-text-main">市场电价趋势</h3>
+<div class="flex gap-2">
+<span class="text-[10px] text-primary font-bold">近6个月</span>
+<span class="material-symbols-outlined text-[14px] text-text-muted">info</span>
+</div>
+</div>
+<div class="relative h-40 w-full">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 300 100">
+<defs>
+<linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#10b981" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#10b981" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+<path d="M0 80 Q 50 70, 100 75 T 200 60 T 300 50 L 300 100 L 0 100 Z" fill="url(#chartGradient)"></path>
+<path d="M0 80 Q 50 70, 100 75 T 200 60 T 300 50" fill="none" stroke="#10b981" stroke-width="2"></path>
+<circle cx="0" cy="80" fill="#10b981" r="3"></circle>
+<circle cx="100" cy="75" fill="#10b981" r="3"></circle>
+<circle cx="200" cy="60" fill="#10b981" r="3"></circle>
+<circle cx="300" cy="50" fill="#10b981" r="3"></circle>
+</svg>
+<div class="flex justify-between mt-2 px-1 text-[10px] text-text-muted">
+<span>12月</span>
+<span>1月</span>
+<span>2月</span>
+<span>3月</span>
+<span>4月</span>
+<span>5月</span>
+</div>
+</div>
+</div>
+<div class="p-4 bg-slate-50 rounded-xl border border-dashed border-slate-200 mb-4">
+<h4 class="text-xs font-bold text-text-main mb-1">说明</h4>
+<p class="text-[11px] text-text-secondary leading-relaxed">
+                    数据来源于各地发改委公示文件及电力交易中心，每月初更新上月数据。电价包含代征代缴政府性基金及附加。
+                </p>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-40 flex items-center justify-around ios-blur border-t border-slate-100 px-2 pb-6 pt-2">
+<a class="flex flex-col items-center justify-center gap-0.5 w-16 text-text-muted" href="#">
+<span class="material-symbols-outlined text-[26px]">grid_view</span>
+<p class="text-[10px] font-medium">项目</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 w-16 text-text-muted" href="#">
+<span class="material-symbols-outlined text-[26px]">calculate</span>
+<p class="text-[10px] font-medium">测算</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 w-16 text-primary" href="#">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">menu_book</span>
+<p class="text-[10px] font-bold">知识库</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 w-16 text-text-muted" href="#">
+<span class="material-symbols-outlined text-[26px]">feed</span>
+<p class="text-[10px] font-medium">资讯</p>
+</a>
+</div>
+</div>
+
+</body></html>
+
+<!-- Solar Industry Knowledge Base -->
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>项目详情 - 成本与收益</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#10b981",
+                        "background": "#FFFFFF",
+                        "surface": "#F9FAFB",
+                        "text-main": "#111827",
+                        "text-secondary": "#4B5563",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #FFFFFF;
+            color: #111827;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background overflow-hidden border-x border-slate-100 shadow-xl">
+<header class="flex items-center bg-white px-4 py-2 z-20 shrink-0 border-b border-slate-50">
+<button class="size-10 flex items-center justify-start active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-slate-800 text-2xl">chevron_left</span>
+</button>
+<div class="flex-1 flex flex-col items-center">
+<h2 class="text-text-main text-[17px] font-bold leading-tight">项目详情</h2>
+<p class="text-[11px] text-text-secondary">天际工业园</p>
+</div>
+<div class="size-10"></div>
+</header>
+<div class="px-4 bg-white shrink-0">
+<div class="flex">
+<a class="flex-1 flex flex-col items-center justify-center border-b-2 border-transparent text-text-secondary pb-3 pt-3" href="#">
+<p class="text-sm font-medium">基本信息</p>
+</a>
+<a class="flex-1 flex flex-col items-center justify-center border-b-2 border-primary text-primary pb-3 pt-3" href="#">
+<p class="text-sm font-bold">成本与收益</p>
+</a>
+</div>
+</div>
+<div class="flex-1 px-4 py-4 space-y-4 overflow-y-auto no-scrollbar bg-slate-50/50">
+<div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">insights</span>
+<h3 class="text-sm font-bold text-text-main">收益概况</h3>
+</div>
+<div class="grid grid-cols-3 gap-y-5 gap-x-2">
+<div class="flex flex-col">
+<span class="text-[10px] text-text-secondary mb-1">总投资 (万元)</span>
+<span class="text-base font-bold text-text-main">428.50</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-text-secondary mb-1">全投资IRR</span>
+<span class="text-base font-bold text-primary">12.42%</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-text-secondary mb-1">回收周期 (年)</span>
+<span class="text-base font-bold text-text-main">6.25</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-text-secondary mb-1">年发电量 (万kWh)</span>
+<span class="text-base font-bold text-text-main">135.2</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-text-secondary mb-1">年收益 (万元)</span>
+<span class="text-base font-bold text-text-main">68.45</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">settings_input_component</span>
+<h3 class="text-sm font-bold text-text-main">技术参数</h3>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="text-xs text-text-secondary">装机容量</span>
+<span class="text-xs font-bold text-text-main">1.2 MWp</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-text-secondary">组件品牌/功率</span>
+<span class="text-xs font-bold text-text-main">主流品牌 / 580Wp</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-text-secondary">逆变器品牌</span>
+<span class="text-xs font-bold text-text-main">知名品牌</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-slate-100 shadow-sm">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">list_alt</span>
+<h3 class="text-sm font-bold text-text-main">主要成本构成</h3>
+</div>
+<span class="text-[10px] text-slate-400 font-medium">占比</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">grid_on</span>
+</div>
+<div>
+<p class="text-xs font-bold text-text-main">光伏组件</p>
+<p class="text-[10px] text-text-secondary">单价: 0.85 元/W</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-text-main">¥102.0万</p>
+<p class="text-[10px] text-primary">45%</p>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">foundation</span>
+</div>
+<div>
+<p class="text-xs font-bold text-text-main">支架及辅材</p>
+<p class="text-[10px] text-text-secondary">含固定件与防水</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-text-main">¥45.2万</p>
+<p class="text-[10px] text-primary">20%</p>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">engineering</span>
+</div>
+<div>
+<p class="text-xs font-bold text-text-main">劳务施工</p>
+<p class="text-[10px] text-text-secondary">包含安装与并网</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-text-main">¥33.9万</p>
+<p class="text-[10px] text-primary">15%</p>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 pb-2">
+<button class="w-full py-3.5 rounded-xl border border-primary text-primary bg-white text-sm font-bold active:bg-primary active:text-white transition-all shadow-sm">
+                编辑
+            </button>
+</div>
+<div class="h-6"></div>
+</div>
+<nav class="shrink-0 border-t border-slate-100 bg-white/95 backdrop-blur-md px-4 pb-6 pt-2 z-30">
+<div class="flex justify-between">
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-primary" href="#">
+<span class="material-symbols-outlined filled" style="font-variation-settings: 'FILL' 1;">folder</span>
+<p class="text-[10px] font-bold">项目</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">calculate</span>
+<p class="text-[10px] font-medium">测算</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<p class="text-[10px] font-medium">知识库</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">article</span>
+<p class="text-[10px] font-medium">资讯</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>
+
+<!-- Solar Industry Knowledge Base -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>测算工具</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2D9CDB",
+                        "brand-green": "#10B981","bg-white": "#FFFFFF",
+                        "bg-light": "#F2F2F7",
+                        "text-main": "#1C1C1E",
+                        "text-secondary": "#8E8E93"
+                    },
+                    fontFamily: {
+                        sans: ["'Noto Sans SC'", "sans-serif"]
+                    }
+                }
+            }
+        };
+    </script>
+<style type="text/tailwindcss">
+        body {
+            background-color: #FFFFFF;
+            color: #1C1C1E;
+            -webkit-font-smoothing: antialiased;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+        .ios-tab-shadow {
+            box-shadow: 0 -0.5px 0 0 rgba(0,0,0,0.1);
+        }
+        input, select {
+            @apply border-gray-200 bg-gray-50;
+        }.tab-active-green:checked + span {
+            color: #10B981 !important;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-sans min-h-screen pb-24">
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto">
+<div class="flex size-10 items-center justify-center"></div>
+<h2 class="text-text-main text-lg font-bold flex-1 text-center">测算工具</h2>
+<div class="flex size-10 items-center justify-end"></div>
+</div>
+</header>
+<main class="max-w-md mx-auto px-4 py-4 space-y-6">
+<div class="flex h-10 items-center justify-center rounded-lg bg-gray-100 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white has-[:checked]:shadow-sm text-text-secondary transition-all">
+<input checked="" class="hidden" name="mode-toggle" type="radio" value="Investor"/>
+<span class="truncate text-sm font-medium transition-colors duration-200 [.has-\[\:checked\]_&amp;]:text-brand-green">收益测算</span>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white has-[:checked]:shadow-sm text-text-secondary has-[:checked]:text-text-main text-sm font-medium transition-all">
+<input class="hidden" name="mode-toggle" type="radio" value="EPC"/>
+<span class="truncate">EPC成本测算</span>
+</label>
+</div>
+<section class="space-y-4">
+<h3 class="text-text-main text-xs font-bold uppercase tracking-wider px-1">项目参数</h3>
+<div class="grid grid-cols-1 gap-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">省份</label>
+<div class="relative">
+<select class="appearance-none w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green focus:border-transparent outline-none transition-all">
+<option>广东省</option>
+<option>北京市</option>
+<option>上海市</option>
+<option>江苏省</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-text-secondary text-lg">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">城市</label>
+<div class="relative">
+<select class="appearance-none w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green focus:border-transparent outline-none transition-all">
+<option>广州市</option>
+<option>深圳市</option>
+<option>佛山市</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-text-secondary text-lg">expand_more</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">容量 (MW)</label>
+<input class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all" placeholder="5.0" type="number" value="5.0"/>
+</div>
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">安装方式</label>
+<div class="relative">
+<select class="appearance-none w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all">
+<option>地面电站</option>
+<option>分布式屋顶</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-text-secondary text-lg">expand_more</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">电价模式</label>
+<div class="relative">
+<select class="appearance-none w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all">
+<option>自发自用</option>
+<option>全额上网</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-text-secondary text-lg">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">总投资 (万元)</label>
+<input class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all" type="number" value="3000"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">自发自用比例 (%)</label>
+<div class="relative">
+<input class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all" type="number" value="80"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-text-secondary text-xs">%</span>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-xs font-medium text-text-secondary mb-1.5 ml-1">电价折扣 (%)</label>
+<div class="relative">
+<input class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-brand-green outline-none transition-all" type="number" value="90"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-text-secondary text-xs">%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="pt-4 pb-12">
+<button class="w-full bg-brand-green text-white font-bold py-4 rounded-xl shadow-lg shadow-brand-green/20 active:opacity-80 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">calculate</span>
+                开始测算
+            </button>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-xl ios-tab-shadow pb-8 pt-2 z-50 border-t border-gray-100">
+<div class="flex max-w-md mx-auto px-4">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-text-secondary" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<p class="text-[10px] font-bold">项目</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-brand-green" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<p class="text-[10px] font-bold">测算</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-text-secondary" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<p class="text-[10px] font-bold">知识库</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-text-secondary" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<p class="text-[10px] font-bold">资讯</p>
+</a>
+</div>
+</nav>
+
+</body></html>
+
+<!-- Solar Industry Knowledge Base -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#059669",
+                        "primary-light": "#ecfdf5",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Source Han Sans SC", "Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>行业资讯 - 热搜榜单</title>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+            font-family: "Source Han Sans SC", sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-display text-slate-900">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light max-w-md mx-auto shadow-xl">
+<header class="sticky top-0 z-10 bg-background-light/80 backdrop-blur-md border-b border-slate-100">
+<div class="flex items-center justify-center h-14 px-4">
+<h1 class="text-lg font-bold tracking-tight text-slate-900">行业资讯</h1>
+</div>
+</header>
+<div class="px-4 py-3">
+<div class="relative flex items-center group">
+<span class="material-symbols-outlined absolute left-3 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-slate-100 border-none rounded-xl py-2.5 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all placeholder:text-slate-400" placeholder="搜索行业动态、关键词" type="text"/>
+</div>
+</div>
+<section class="mt-2">
+<div class="flex items-center justify-between px-4 py-2">
+<h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                热搜榜单
+                <span class="material-symbols-outlined text-primary text-xl fill-1">local_fire_department</span>
+</h2>
+<button class="text-xs text-slate-500 flex items-center">
+                更多 <span class="material-symbols-outlined text-xs">chevron_right</span>
+</button>
+</div>
+<div class="px-4 space-y-1">
+<div class="flex items-center gap-4 py-3 border-b border-slate-50">
+<span class="text-lg font-bold text-primary italic w-6">1</span>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="text-base font-medium text-slate-900 truncate">#组件价格触底#</span>
+<span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-700 text-[10px] font-bold rounded">热</span>
+</div>
+<p class="text-xs text-slate-500 mt-0.5">12.5万 热度</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-3 border-b border-slate-50">
+<span class="text-lg font-bold text-emerald-500 italic w-6">2</span>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="text-base font-medium text-slate-900 truncate">#分布式配储新政#</span>
+<span class="px-1.5 py-0.5 bg-emerald-50 text-emerald-600 text-[10px] font-bold rounded border border-emerald-100">新</span>
+</div>
+<p class="text-xs text-slate-500 mt-0.5">8.9万 热度</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-3 border-b border-slate-50">
+<span class="text-lg font-bold text-emerald-400 italic w-6">3</span>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="text-base font-medium text-slate-900 truncate">HJT电池效率再创新高</span>
+</div>
+<p class="text-xs text-slate-500 mt-0.5">7.2万 热度</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-3 border-b border-slate-50">
+<span class="text-lg font-bold text-slate-300 italic w-6 text-center">4</span>
+<span class="text-base font-medium text-slate-700 truncate flex-1">光伏出海遭遇欧盟调查</span>
+</div>
+<div class="flex items-center gap-4 py-3 border-b border-slate-50">
+<span class="text-lg font-bold text-slate-300 italic w-6 text-center">5</span>
+<span class="text-base font-medium text-slate-700 truncate flex-1">内蒙古大型风光基地并网</span>
+</div>
+</div>
+</section>
+<section class="mt-6 pb-24">
+<div class="px-4 py-2">
+<h2 class="text-lg font-bold text-slate-900">精选资讯</h2>
+</div>
+<div class="space-y-4 px-4 mt-2">
+<div class="flex gap-4 bg-white rounded-xl overflow-hidden active:bg-slate-50 transition-colors">
+<div class="flex-1 flex flex-col justify-between py-1">
+<h3 class="text-base font-semibold text-slate-900 line-clamp-2 leading-snug">
+                        国家能源局：1-5月太阳能发电投资同比增长12.5%
+                    </h3>
+<div class="mt-3 flex items-center gap-3 text-[11px] text-slate-400">
+<span>行业日报</span>
+<span>2小时前</span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-slate-100 flex-shrink-0">
+<img alt="Solar panel farm" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1zr4dUFukAkQObviErETUi8fnfXxqUwiZfHuqihUkQW0AhC6-q-zmltUn6VoCkKJUYj_Y9LZwUQTZS5L-Xusr_o0QQmJccld2jEvCLZGGe2GhzVBndAyb9GNBBhs4RCi21nhJEuVBiEzb3VAfLJeD6ZsmYcOO-Y1Zlc6JQwddRCtuJRZOldHSkaZqWfszFdfG5UWmE0YjlTcsHfi8BJxdcIh_gCrk01gB0qZSvr0YN6ssEUdTP6X8vQdY01um8fvT6oaT57F0R5k"/>
+</div>
+</div>
+<div class="flex gap-4 bg-white rounded-xl overflow-hidden active:bg-slate-50 transition-colors">
+<div class="flex-1 flex flex-col justify-between py-1">
+<h3 class="text-base font-semibold text-slate-900 line-clamp-2 leading-snug">
+                        深度解读：2024年下半年硅料价格走势分析报告
+                    </h3>
+<div class="mt-3 flex items-center gap-3 text-[11px] text-slate-400">
+<span>行业观察</span>
+<span>5小时前</span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-slate-100 flex-shrink-0">
+<img alt="Silicon material" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2SM4YuoJ-Uh49InipaVnRJfxqvWgQtMsPhWXjtIezhcWwgfTUGQuNx9Zq2eFKR5E8F3HXVMAwB2EbjANlIavLI9kWc3s4Kbo7kIM7xUJEISUtRJLYhac14tWvBYstO9oHqjocForUo-ZqqD6jWn1nyKskYisX1iCA34DoYZSgaFyJqWcns5KQj-Iz018yp0E2aSN-52dCxIWA0B8fZuo2uzWjuPsv8D8Bp6j4OO_8tesYPwR1vZSaCfVIFhyvB1UN59PxvTh-DV8"/>
+</div>
+</div>
+<div class="flex flex-col gap-3 py-2 border-t border-slate-50 mt-2">
+<h3 class="text-base font-semibold text-slate-900 line-clamp-2">
+                    某巨头宣布投资100亿建设20GW高效单晶组件生产基地
+                </h3>
+<div class="grid grid-cols-3 gap-2">
+<img class="w-full h-20 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYlOsWkh75OIF81umXm3KTEK9wFNqaQbV0YuoMDa9r2IuEqt5-ashJTIFXVn0-rFqckxw3dzNb3LP2nw7b1xV-1ExIYv01iOSUOVimh7mS1GdUBmF6_Ks70-kMHD6evBq4vvBKVVzyF7AYVUQqmg8QOxYRnPaCVT9-DnRO8N9fcOvc4r4Tfd7bPMOpLWVqJiqYU_WOcZs3EeXoG3zGOjqH-JPOcVsQoZhJNpLBcbK41lkNTodmFf6WWxADFG5ITpJj5abC9HBhfSQ"/>
+<img class="w-full h-20 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9OwlRd42OVULTNqtP2OjjDDYu1XUv5_wjo24MaBfdQBuEb6TvhjCVYOxwMVh50ewIGpKJv8vdzzmIpkZp2zM9e1QlCjpyKc4chuOVzm0mvKgaXrdqAVAXvMBzVovhQQReHfkSh5IxyBO4kWILLX-ne8Bowqcdr1ylrS8hd9yLg0tdeLgK3y3wtWLACAkclrmWb70vaBA2sLct-gsg-vr4RGAtDid_Wf1mXIJP9-LSAhVxnrSCgD5HDdLil25yM_oRiUA7nwVCTPM"/>
+<img class="w-full h-20 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4v_PI3JAXzYoQes4_5AmPXBrBq7OBGGVMqLSiHY3rIOLENoumXtXoV-BPws-IccdQNfeb8MVZdbENhplZ8ZQkILBeWD4Htej7uC0-mstu9CafszsoYzX6STKvgXafGTMbwbewMTxACA8fsxO9rNOpnbJsCrspm8PT0XbZ073IzNuEwIDsjc9oTryF0OjjNMaZWVbFrE8rcjc8ensdibz3dEN2cUx6et4ucggBIH6PLIm0QJqBbaJ7GcltVF6iknu-flgFKM0KqKU"/>
+</div>
+<div class="flex items-center gap-3 text-[11px] text-slate-400">
+<span>每日财报</span>
+<span>昨天</span>
+</div>
+</div>
+</div>
+</section>
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/95 backdrop-blur-md border-t border-slate-100 px-6 pb-6 pt-2 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">grid_view</span>
+<span class="text-[10px] font-medium">项目</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">calculate</span>
+<span class="text-[10px] font-medium">测算</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+<span class="text-[10px] font-medium">知识库</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill-1">news</span>
+<span class="text-[10px] font-bold">资讯</span>
+</a>
+</nav>
+</div>
+
+</body></html>
+
+<!-- 登录与注册 (Login & Sign Up) -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#ffffff",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans SC", "Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: "Noto Sans SC", sans-serif;
+            background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuDteklLI2RecCcsz7ti-6cUftt8gdycjXJxPW0BkjrqjSUJISKGwp-DZyZzIolxAlx2JoWnjm2ihIsfQNthcgeeeX7ZNFqOIYE28glFtcyL9Yuq_7VYppqMLFsO5jYB7J4WOFxGM7MuDVUn-tJHLFY4m87A445krNDnR9RXbufhhYNmxPvhgXn-_3JHHEX3exu5B2WvpSIox8_RFD9PS8YPpcOt6Vcw1M4tfshI37h4ue7zIzWkTbKpvyhUWIelYJ1ULUEXrA7k5YE);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .dark .glass-card {
+            background: rgba(16, 34, 22, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .legal-content::-webkit-scrollbar {
+            width: 4px;
+        }
+        .legal-content::-webkit-scrollbar-thumb {
+            background: rgba(19, 236, 91, 0.3);
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col text-slate-900 dark:text-slate-100 overflow-hidden">
+<div class="relative flex h-screen w-full flex-col">
+<div class="absolute top-0 left-0 right-0 z-20 flex items-center p-4">
+<button class="text-white flex size-10 items-center justify-center rounded-full bg-black/20 backdrop-blur-md border border-white/10 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<div class="flex flex-col items-center pt-24 pb-12 text-center px-6 z-10">
+<div class="w-16 h-16 bg-primary/20 backdrop-blur-xl rounded-2xl flex items-center justify-center mb-5 border border-white/20 shadow-2xl">
+<span class="material-symbols-outlined text-primary text-4xl">solar_power</span>
+</div>
+<h1 class="text-3xl font-bold text-white drop-shadow-2xl tracking-tight">光伏投资助手</h1>
+<p class="text-white/80 text-sm mt-2 drop-shadow-lg font-medium tracking-wide">服务协议与隐私政策</p>
+</div>
+<div class="mt-auto px-4 pb-8 z-10 w-full max-w-md mx-auto">
+<div class="glass-card rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.3)] overflow-hidden flex flex-col max-h-[60vh] border border-white/20 dark:border-white/5">
+<div class="px-8 pt-6">
+<div class="flex border-b border-slate-200/50 dark:border-slate-700/50 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-slate-900 dark:text-slate-100 pb-3 pt-2" href="#">
+<p class="text-sm font-bold leading-normal">服务协议</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-slate-400 dark:text-slate-500 pb-3 pt-2" href="#">
+<p class="text-sm font-bold leading-normal">隐私政策</p>
+</a>
+</div>
+</div>
+<div class="legal-content overflow-y-auto p-8 pt-6 space-y-6">
+<section>
+<h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">1. 服务确认与接纳</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            欢迎您使用“光伏投资助手”。本协议是用户与本平台之间关于使用本工具及相关服务所订立的协议。您在使用本工具前，请务必仔细阅读、并充分理解本协议。
+                        </p>
+</section>
+<section>
+<h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">2. 账号注册与安全</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            您需要通过手机号验证或密码方式登录。您应当妥善保管您的账号信息及验证码。对于因您个人原因导致的账号泄露，本平台不承担任何法律责任。
+                        </p>
+</section>
+<section>
+<h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">3. 专业数据使用声明</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            本工具提供的收益分析及投资建议仅供参考。光伏电站投资受政策、光照条件、施工质量等多种因素影响，投资者应结合实际情况独立判断，并自行承担投资风险。
+                        </p>
+</section>
+<section>
+<h2 class="text-base font-bold text-slate-900 dark:text-white mb-3">4. 用户权利与义务</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            用户承诺在使用本服务时遵循国家法律法规，不利用本平台从事任何违法违规活动，包括但不限于非法采集电站数据或干扰系统运行。
+                        </p>
+</section>
+</div>
+<div class="px-8 py-6 bg-slate-50/50 dark:bg-black/20 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-start gap-3 mb-6">
+<input class="mt-0.5 rounded border-slate-300 text-primary focus:ring-primary h-4 w-4" id="agree" type="checkbox"/>
+<label class="text-[11px] text-slate-500 leading-relaxed" for="agree">
+                            我已完整阅读并同意上述协议内容，了解投资光伏资产的相关风险。
+                        </label>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-slate-900 font-bold py-4 rounded-2xl transition-all shadow-lg shadow-primary/20 active:scale-[0.98]">
+                        确认并继续
+                    </button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
+
+<!-- 登录与注册 (Login & Sign Up) -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "brand-dark": "#111827",
+                    },
+                    fontFamily: {
+                        "sans": ["Noto Sans SC", "sans-serif"],
+                        "display": ["Noto Sans SC", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: "Noto Sans SC", sans-serif;
+            background-color: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        input::placeholder {
+            color: #94a3b8;
+        }
+        .ios-input {
+            @apply w-full h-12 px-4 rounded-xl border-slate-200 bg-slate-50 focus:border-brand-dark focus:ring-1 focus:ring-brand-dark text-slate-900 text-[15px] transition-all duration-200 outline-none;
+        }
+        .field-label {
+            @apply text-slate-500 text-xs font-medium px-1 mb-1.5 block;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen bg-white">
+<div class="max-w-md mx-auto min-h-screen flex flex-col px-6">
+<div class="flex items-center py-4 -ml-2">
+<button class="flex size-10 items-center justify-center rounded-full active:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-900 text-2xl">arrow_back_ios_new</span>
+</button>
+</div>
+<div class="mt-4 mb-10">
+<h1 class="text-3xl font-bold text-slate-900 tracking-tight">注册新账号</h1>
+<p class="text-slate-500 text-[15px] mt-2">加入光伏投资助手，开启数智化管理</p>
+</div>
+<form class="flex-1 flex flex-col pb-12">
+<div class="space-y-6">
+<div>
+<label class="field-label">姓名</label>
+<input class="ios-input" placeholder="请输入您的真实姓名" type="text"/>
+</div>
+<div>
+<label class="field-label">账号</label>
+<input class="ios-input" placeholder="请设置登录账号" type="text"/>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div>
+<label class="field-label">设置密码</label>
+<input class="ios-input" placeholder="至少8位字符" type="password"/>
+</div>
+<div>
+<label class="field-label">确认密码</label>
+<input class="ios-input" placeholder="请再次输入密码" type="password"/>
+</div>
+</div>
+<div>
+<label class="field-label">公司名称</label>
+<input class="ios-input" placeholder="请输入完整企业名称" type="text"/>
+</div>
+</div>
+<div class="mt-auto pt-10">
+<div class="flex items-start gap-3 mb-6">
+<div class="flex items-center h-5">
+<input class="rounded border-slate-300 text-brand-dark focus:ring-brand-dark h-[18px] w-[18px]" id="agreement" type="checkbox"/>
+</div>
+<label class="text-[13px] text-slate-500 leading-snug" for="agreement">
+                        注册即代表您同意 <a class="text-brand-dark font-medium underline underline-offset-2" href="#">《服务协议》</a> 与 <a class="text-brand-dark font-medium underline underline-offset-2" href="#">《隐私政策》</a>
+</label>
+</div>
+<button class="w-full bg-brand-dark hover:bg-slate-800 text-white font-bold py-4 rounded-2xl transition-all shadow-lg active:scale-[0.98]" type="submit">
+                    立即注册
+                </button>
+<div class="text-center mt-6">
+<span class="text-slate-400 text-sm">已有账号？</span>
+<a class="text-brand-dark font-bold text-sm ml-1" href="#">去登录</a>
+</div>
+</div>
+</form>
+</div>
+
+</body></html>
+
+<!-- 登录与注册 (Login & Sign Up) -->
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "text-main": "#000000",
+                        "text-secondary": "#666666",
+                    },
+                    fontFamily: {
+                        "sans": ["Noto Sans SC", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.5rem",
+                        "3xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: "Noto Sans SC", sans-serif;
+            background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDteklLI2RecCcsz7ti-6cUftt8gdycjXJxPW0BkjrqjSUJISKGwp-DZyZzIolxAlx2JoWnjm2ihIsfQNthcgeeeX7ZNFqOIYE28glFtcyL9Yuq_7VYppqMLFsO5jYB7J4WOFxGM7MuDVUn-tJHLFY4m87A445krNDnR9RXbufhhYNmxPvhgXn-_3JHHEX3exu5B2WvpSIox8_RFD9PS8YPpcOt6Vcw1M4tfshI37h4ue7zIzWkTbKpvyhUWIelYJ1ULUEXrA7k5YE');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .glass-card {
+            background: #FFFFFF;
+            box-shadow: 0 10px 40px -10px rgba(0,0,0,0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col text-slate-900 overflow-x-hidden">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="h-12 w-full"></div>
+<div class="flex flex-col items-center pt-8 pb-10 text-center px-6 flex-grow">
+<div class="w-20 h-20 bg-primary/20 backdrop-blur-md rounded-2xl flex items-center justify-center mb-6 border border-white/30 shadow-xl">
+<span class="material-symbols-outlined text-primary text-5xl">solar_power</span>
+</div>
+<h1 class="text-3xl font-bold text-white drop-shadow-lg tracking-tight">光伏投资助手</h1>
+<p class="text-white/90 text-sm mt-3 drop-shadow-md font-medium max-w-[200px] leading-relaxed">专业 EPC 与投资者的<br/>数智化工具</p>
+</div>
+<div class="px-4 pb-12">
+<div class="glass-card rounded-3xl overflow-hidden p-8">
+<div class="mb-8">
+<h2 class="text-2xl font-bold text-black">账号密码登录</h2>
+<div class="h-1 w-8 bg-primary mt-2 rounded-full"></div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="flex flex-col w-full">
+<label class="text-black text-sm font-bold tracking-wide mb-2 ml-1">账号 / 手机号</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-500 material-symbols-outlined">person</span>
+<input class="form-input flex w-full rounded-2xl text-black focus:outline-0 focus:ring-2 focus:ring-primary border border-slate-200 bg-slate-50 h-14 placeholder:text-slate-400 pl-12 pr-4 text-base font-normal transition-all" placeholder="请输入账号或手机号" type="text"/>
+</div>
+</div>
+<div class="flex flex-col w-full">
+<label class="text-black text-sm font-bold tracking-wide mb-2 ml-1">密码</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-500 material-symbols-outlined">lock</span>
+<input class="form-input flex w-full rounded-2xl text-black focus:outline-0 focus:ring-2 focus:ring-primary border border-slate-200 bg-slate-50 h-14 placeholder:text-slate-400 pl-12 pr-12 text-base font-normal transition-all" placeholder="请输入密码" type="password"/>
+<span class="absolute right-4 text-slate-500 material-symbols-outlined cursor-pointer">visibility_off</span>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="w-full bg-primary hover:bg-primary/90 text-black font-bold py-4 rounded-2xl transition-all shadow-lg active:scale-[0.98]">
+                        登录
+                    </button>
+</div>
+<div class="flex justify-center pt-6 text-sm">
+<a class="text-primary font-bold hover:underline" href="#">注册新账号</a>
+</div>
+<div class="pt-8">
+<div class="flex items-start gap-3">
+<input class="mt-0.5 rounded border-slate-300 text-primary focus:ring-primary h-4 w-4 bg-white" id="agreement" type="checkbox"/>
+<label class="text-[11px] text-slate-600 leading-relaxed" for="agreement">
+                            我已阅读并同意 <a class="text-black underline font-bold" href="#">《服务协议》</a>、<a class="text-black underline font-bold" href="#">《隐私政策》</a> 以及 <a class="text-black underline font-bold" href="#">《安全须知》</a>
+</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
+
